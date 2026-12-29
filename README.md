@@ -84,40 +84,31 @@ Hey, I'm **Lobhas Ramatkar** — an **AI & Data Science** major who loves bridgi
 
 ---
 
-### GitHub Activity
+### 2026 Build Log
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=lobhasramatkar8888&theme=tokyonight" width="98%" alt="Lobhas's GitHub Profile Details" />
-  <br />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=lobhasramatkar8888&theme=tokyonight" width="49%" alt="Lobhas's GitHub Stats" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=lobhasramatkar8888&theme=tokyonight" width="49%" alt="Top Languages by Repository" />
+  <img src="./assets/build-timeline.svg" width="100%" alt="2026 Build Log — Timeline of shipped AI and 3D projects" />
 </div>
 
 <br />
 
+### Inside the Lab
+
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=lobhasramatkar8888&hide_border=true&background=0a0f1d&ring=38bdf8&fire=f59e0b&currStreakLabel=cbd5e1&sideLabels=94a3b8&currStreakNum=f8fafc&sideNums=f8fafc&dates=64748b" width="66%" alt="GitHub Streak" />
+  <img src="./assets/code-card.svg" width="100%" alt="lobhas.py — Developer snapshot card" />
 </div>
 
 <br />
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=lobhasramatkar8888&bg_color=0a0f1d&color=cbd5e1&line=38bdf8&point=f59e0b&area=true&area_color=7c3aed&hide_border=true&radius=12" width="98%" alt="Contribution Activity Graph" />
-</div>
-
-<!--
-  Contribution Snake Animation (auto-generated daily by .github/workflows/snake.yml)
-  Once you push this repo to GitHub and the "Generate Contribution Snake" workflow
-  completes its first run, uncomment the block below:
+### Contribution Snake
 
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lobhasramatkar8888/lobhasramatkar8888/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lobhasramatkar8888/lobhasramatkar8888/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/lobhasramatkar8888/lobhasramatkar8888/output/github-contribution-grid-snake-dark.svg" width="100%" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/lobhasramatkar8888/lobhasramatkar8888/output/github-contribution-grid-snake.svg" width="100%" />
   </picture>
 </div>
--->
 
 <br />
 

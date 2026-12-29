@@ -1,0 +1,84 @@
+<svg width="1140" height="276" viewBox="0 0 1140 276" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="lobhas.py — Developer snapshot card">
+  <defs>
+    <clipPath id="ccClip">
+      <rect width="1140" height="276" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#ccClip)">
+    <!-- Solid crisp light editor background -->
+    <rect width="1140" height="276" fill="#ffffff"/>
+
+    <!-- Soft top window bar -->
+    <rect x="0" y="0" width="1140" height="44" fill="#f1f5f9"/>
+    <line x1="0" y1="44" x2="1140" y2="44" stroke="#e2e8f0" stroke-width="1.2"/>
+
+    <!-- Window traffic-light dots -->
+    <circle cx="26" cy="22" r="6" fill="#fda4af"/>
+    <circle cx="46" cy="22" r="6" fill="#fcd34d"/>
+    <circle cx="66" cy="22" r="6" fill="#86efac"/>
+
+    <!-- Active filename tab -->
+    <rect x="92" y="8" width="128" height="36" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect x="93" y="34" width="126" height="11" fill="#ffffff"/>
+    <circle cx="110" cy="24" r="4.2" fill="#3b82f6"/>
+    <text x="122" y="28.5" fill="#0f172a" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="12.5" font-weight="600">lobhas.py</text>
+
+    <!-- Right status pill -->
+    <rect x="998" y="12" width="122" height="20" rx="10" fill="#dbeafe" stroke="#93c5fd"/>
+    <text x="1059" y="25.5" text-anchor="middle" fill="#1e40af" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="10.5" font-weight="600">Python 3 · main</text>
+
+    <!-- Line number gutter -->
+    <rect x="0" y="45" width="54" height="231" fill="#f8fafc"/>
+    <line x1="54" y1="45" x2="54" y2="276" stroke="#e2e8f0" stroke-width="1"/>
+    <g fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="13.5" text-anchor="end">
+      <text x="40" y="79">1</text>
+      <text x="40" y="105">2</text>
+      <text x="40" y="131">3</text>
+      <text x="40" y="157">4</text>
+      <text x="40" y="183">5</text>
+      <text x="40" y="209">6</text>
+      <text x="40" y="235">7</text>
+      <text x="40" y="261">8</text>
+    </g>
+
+    <!-- Subtle indent guide -->
+    <line x1="78" y1="116" x2="78" y2="265" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 3"/>
+
+    <!-- Code block with exact column alignment -->
+    <g font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="14" font-weight="500">
+      <!-- Line 1 -->
+      <text x="74" y="79" fill="#94a3b8"># who's behind the commits</text>
+      <!-- Line 2 -->
+      <text x="74" y="105"><tspan fill="#7c3aed" font-weight="700">class</tspan> <tspan fill="#0369a1" font-weight="700">LobhasRamatkar</tspan><tspan fill="#334155">:</tspan></text>
+
+      <!-- Indented key column at x=106, '=' column at x=212, value column at x=232 -->
+      <text x="106" y="131" fill="#0f172a">major</text>
+      <text x="212" y="131" fill="#64748b">=</text>
+      <text x="232" y="131" fill="#047857">"AI &amp; Data Science"</text>
+
+      <text x="106" y="157" fill="#0f172a">github_age</text>
+      <text x="212" y="157" fill="#64748b">=</text>
+      <text x="232" y="157" fill="#047857">"Building on GitHub since 2017"</text>
+
+      <text x="106" y="183" fill="#0f172a">focus</text>
+      <text x="212" y="183" fill="#64748b">=</text>
+      <text x="232" y="183"><tspan fill="#334155">[</tspan><tspan fill="#b45309">"AI / ML"</tspan><tspan fill="#334155">, </tspan><tspan fill="#b45309">"Computer Vision"</tspan><tspan fill="#334155">, </tspan><tspan fill="#b45309">"Real-Time 3D &amp; WebGL"</tspan><tspan fill="#334155">]</tspan></text>
+
+      <text x="106" y="209" fill="#0f172a">exploring</text>
+      <text x="212" y="209" fill="#64748b">=</text>
+      <text x="232" y="209"><tspan fill="#334155">[</tspan><tspan fill="#9d174d">"LLM Agents"</tspan><tspan fill="#334155">, </tspan><tspan fill="#9d174d">"Relativistic Shaders"</tspan><tspan fill="#334155">, </tspan><tspan fill="#9d174d">"Local Speech AI"</tspan><tspan fill="#334155">]</tspan></text>
+
+      <text x="106" y="235" fill="#0f172a">building</text>
+      <text x="212" y="235" fill="#64748b">=</text>
+      <text x="232" y="235" fill="#047857">"Turning curious physics &amp; AI ideas into interactive web labs"</text>
+
+      <text x="106" y="261" fill="#0f172a">open_to</text>
+      <text x="212" y="261" fill="#64748b">=</text>
+      <text x="232" y="261"><tspan fill="#334155">[</tspan><tspan fill="#1e40af">"Collaborations"</tspan><tspan fill="#334155">, </tspan><tspan fill="#1e40af">"AI/ML Projects"</tspan><tspan fill="#334155">, </tspan><tspan fill="#1e40af">"Creative 3D Web"</tspan><tspan fill="#334155">]</tspan></text>
+    </g>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="0.75" y="0.75" width="1138.5" height="274.5" rx="15.25" stroke="#cbd5e1" stroke-width="1.5"/>
+</svg>
