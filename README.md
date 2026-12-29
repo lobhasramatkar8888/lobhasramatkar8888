@@ -24,45 +24,52 @@ Hey, I'm **Lobhas Ramatkar** — an **AI & Data Science** major who loves bridgi
 
 ---
 
-### Live Spotlight · Black Hole Explorer
+### AI Projects
 
 <div align="center">
-  <a href="https://github.com/lobhasramatkar8888/BlackHole">
-    <img src="https://raw.githubusercontent.com/lobhasramatkar8888/BlackHole/main/black-hole.gif" width="88%" alt="Black Hole Explorer real-time Three.js simulation preview" />
+  <a href="https://github.com/lobhasramatkar8888/Coding_Agent">
+    <img src="./assets/card-coding-agent.svg" width="49%" alt="Coding_Agent" />
+  </a>
+  <a href="https://github.com/lobhasramatkar8888/Japanese-to-English-Tab-Audio-Captioner-Extension">
+    <img src="./assets/card-translator.svg" width="49%" alt="Japanese to English Tab Live Translator" />
   </a>
   <br />
-  <sub>
-    Interactive relativistic black-hole laboratory with Kerr horizon, accretion disk, lensing &amp; test particles —
-    <a href="https://github.com/lobhasramatkar8888/BlackHole"><strong>Explore the repository →</strong></a>
-  </sub>
+  <a href="https://github.com/lobhasramatkar8888/Acute-Lymphoblastic-Leukemia-Classification---Machine-Learning">
+    <img src="./assets/card-leukemia.svg" width="49%" alt="Acute Lymphoblastic Leukemia Classification" />
+  </a>
 </div>
 
----
+<br />
 
-### Featured Projects
+### 3D Projects
 
 <div align="center">
   <a href="https://github.com/lobhasramatkar8888/BlackHole">
     <img src="./assets/card-blackhole.svg" width="49%" alt="Black Hole Explorer" />
   </a>
-  <a href="https://github.com/lobhasramatkar8888/Coding_Agent">
-    <img src="./assets/card-coding-agent.svg" width="49%" alt="Coding_Agent" />
-  </a>
-  <br />
-  <a href="https://github.com/lobhasramatkar8888/Japanese-to-English-Tab-Audio-Captioner-Extension">
-    <img src="./assets/card-translator.svg" width="49%" alt="Japanese to English Tab Live Translator" />
-  </a>
-  <a href="https://github.com/lobhasramatkar8888/Acute-Lymphoblastic-Leukemia-Classification---Machine-Learning">
-    <img src="./assets/card-leukemia.svg" width="49%" alt="Acute Lymphoblastic Leukemia Classification" />
-  </a>
-  <br />
   <a href="https://github.com/lobhasramatkar8888/Botany">
-    <img src="./assets/card-cells.svg" width="49%" alt="Spatial 3D Cell Lab — Botany Plant Cell" />
+    <img src="./assets/card-cells.svg" width="49%" alt="Botany — 3D Plant Cell Hub" />
   </a>
+  <br />
   <a href="https://github.com/lobhasramatkar8888/zoology">
-    <img src="./assets/card-zoology.svg" width="49%" alt="Zoology Animal Cell 3D Prototype" />
+    <img src="./assets/card-zoology.svg" width="49%" alt="Zoology — 3D Animal Cell Prototype" />
   </a>
 </div>
+
+<details>
+  <summary><strong>Preview: Black Hole Explorer live simulation</strong></summary>
+  <br />
+  <div align="center">
+    <a href="https://github.com/lobhasramatkar8888/BlackHole">
+      <img src="https://raw.githubusercontent.com/lobhasramatkar8888/BlackHole/main/black-hole.gif" width="84%" alt="Black Hole Explorer real-time Three.js simulation preview" />
+    </a>
+    <br />
+    <sub>
+      Interactive relativistic black-hole laboratory with Kerr horizon, accretion disk, lensing &amp; test particles —
+      <a href="https://github.com/lobhasramatkar8888/BlackHole"><strong>Explore the repository →</strong></a>
+    </sub>
+  </div>
+</details>
 
 ---
 

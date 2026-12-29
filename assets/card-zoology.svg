@@ -1,18 +1,18 @@
 <svg width="560" height="184" viewBox="0 0 560 184" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Zoology — 3D Animal Cell Prototype">
   <defs>
     <linearGradient id="zooBg" x1="0" y1="0" x2="560" y2="184" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0b1024"/>
-      <stop offset="100%" stop-color="#11162c"/>
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#eef2ff"/>
     </linearGradient>
     <radialGradient id="zooGlow" cx="0.92" cy="0.16" r="0.62">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
-      <stop offset="55%" stop-color="#a855f7" stop-opacity="0.09"/>
-      <stop offset="100%" stop-color="#0b1024" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#a5b4fc" stop-opacity="0.42"/>
+      <stop offset="55%" stop-color="#bae6fd" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="zooBorder" x1="0" y1="0" x2="560" y2="184" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.55"/>
-      <stop offset="60%" stop-color="#334155" stop-opacity="0.5"/>
-      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.5"/>
+      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.68"/>
+      <stop offset="60%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.6"/>
     </linearGradient>
     <clipPath id="zooClip">
       <rect width="560" height="184" rx="16"/>
@@ -24,39 +24,39 @@
 
     <!-- Mini animal cell icon -->
     <g transform="translate(504, 44)">
-      <circle cx="0" cy="0" r="20" fill="#38bdf8" fill-opacity="0.12" stroke="#7dd3fc" stroke-width="1.5"/>
-      <circle cx="-2" cy="1" r="8" fill="#a855f7" fill-opacity="0.35" stroke="#c4b5fd" stroke-width="1.1"/>
-      <circle cx="10" cy="-9" r="2.6" fill="#38bdf8"/>
-      <circle cx="9" cy="9" r="2" fill="#c084fc" opacity="0.8"/>
+      <circle cx="0" cy="0" r="20" fill="#ffffff" stroke="#0284c7" stroke-width="1.6"/>
+      <circle cx="-2" cy="1" r="8" fill="#e0e7ff" stroke="#6366f1" stroke-width="1.2"/>
+      <circle cx="10" cy="-9" r="2.6" fill="#0284c7"/>
+      <circle cx="9" cy="9" r="2" fill="#7c3aed" opacity="0.8"/>
     </g>
 
     <!-- Category pill -->
-    <rect x="24" y="20" width="136" height="22" rx="11" fill="#38bdf8" fill-opacity="0.14" stroke="#38bdf8" stroke-opacity="0.4"/>
-    <text x="92" y="34.5" text-anchor="middle" fill="#7dd3fc" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.6">3D BIOLOGY · WEBGL</text>
+    <rect x="24" y="20" width="136" height="22" rx="11" fill="#e0e7ff" stroke="#a5b4fc"/>
+    <text x="92" y="34.5" text-anchor="middle" fill="#4338ca" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.6">3D BIOLOGY · WEBGL</text>
 
     <!-- Title -->
-    <text x="24" y="74" fill="#f8fafc" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="22" font-weight="700">Zoology — 3D Animal Cell</text>
+    <text x="24" y="74" fill="#0f172a" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="22" font-weight="700">Zoology — 3D Animal Cell</text>
 
     <!-- Description -->
-    <text x="24" y="102" fill="#94a3b8" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="13.5">Interactive Class 11 NCERT 3D animal cell prototype with</text>
-    <text x="24" y="121" fill="#94a3b8" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="13.5">labelled structures, organelle inspector &amp; live toggle controls.</text>
+    <text x="24" y="102" fill="#475569" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="13.5">Interactive Class 11 NCERT 3D animal cell prototype with</text>
+    <text x="24" y="121" fill="#475569" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="13.5">labelled structures, organelle inspector &amp; live toggle controls.</text>
 
     <!-- Tech pills -->
     <g transform="translate(24, 142)" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="11" font-weight="500">
-      <rect x="0" y="0" width="76" height="24" rx="6" fill="#1e293b" stroke="#334155"/>
-      <text x="38" y="16" text-anchor="middle" fill="#e2e8f0">Three.js</text>
+      <rect x="0" y="0" width="76" height="24" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+      <text x="38" y="16" text-anchor="middle" fill="#334155">Three.js</text>
 
-      <rect x="84" y="0" width="58" height="24" rx="6" fill="#1e293b" stroke="#334155"/>
-      <text x="113" y="16" text-anchor="middle" fill="#e2e8f0">Flask</text>
+      <rect x="84" y="0" width="58" height="24" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+      <text x="113" y="16" text-anchor="middle" fill="#334155">Flask</text>
 
-      <rect x="150" y="0" width="90" height="24" rx="6" fill="#1e293b" stroke="#334155"/>
-      <text x="195" y="16" text-anchor="middle" fill="#e2e8f0">JavaScript</text>
+      <rect x="150" y="0" width="90" height="24" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+      <text x="195" y="16" text-anchor="middle" fill="#334155">JavaScript</text>
 
-      <rect x="248" y="0" width="66" height="24" rx="6" fill="#1e293b" stroke="#334155"/>
-      <text x="281" y="16" text-anchor="middle" fill="#e2e8f0">WebGL</text>
+      <rect x="248" y="0" width="66" height="24" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+      <text x="281" y="16" text-anchor="middle" fill="#334155">WebGL</text>
 
-      <text x="512" y="16" text-anchor="end" fill="#7dd3fc" font-weight="600">View Repo →</text>
+      <text x="512" y="16" text-anchor="end" fill="#4338ca" font-weight="700">View Repo →</text>
     </g>
   </g>
-  <rect x="0.75" y="0.75" width="558.5" height="182.5" rx="15.25" stroke="url(#zooBorder)" stroke-width="1.3"/>
+  <rect x="0.75" y="0.75" width="558.5" height="182.5" rx="15.25" stroke="url(#zooBorder)" stroke-width="1.4"/>
 </svg>
