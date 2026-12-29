@@ -57,12 +57,11 @@ Hey, I'm **Lobhas Ramatkar** — an **AI & Data Science** major who loves bridgi
   </a>
   <br />
   <a href="https://github.com/lobhasramatkar8888/Botany">
-    <img src="./assets/card-cells.svg" width="99%" alt="Spatial 3D Cell Lab — Botany & Zoology" />
+    <img src="./assets/card-cells.svg" width="49%" alt="Spatial 3D Cell Lab — Botany Plant Cell" />
   </a>
-  <br />
-  <sub>
-    3D Cell Prototypes: <a href="https://github.com/lobhasramatkar8888/Botany"><strong>Botany (Plant Cell)</strong></a> &nbsp;·&nbsp; <a href="https://github.com/lobhasramatkar8888/zoology"><strong>zoology (Animal Cell)</strong></a>
-  </sub>
+  <a href="https://github.com/lobhasramatkar8888/zoology">
+    <img src="./assets/card-zoology.svg" width="49%" alt="Zoology Animal Cell 3D Prototype" />
+  </a>
 </div>
 
 ---
