@@ -76,36 +76,7 @@ Hey, I'm **Lobhas Ramatkar** — an **AI & Data Science** major who loves bridgi
 ### Tech Stack
 
 <div align="center">
-
-**AI, Machine Learning & Computer Vision**
-
-![Python](https://img.shields.io/badge/Python-0f172a?style=for-the-badge&logo=python&logoColor=38bdf8)
-![OpenCV](https://img.shields.io/badge/OpenCV-0f172a?style=for-the-badge&logo=opencv&logoColor=2dd4bf)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-0f172a?style=for-the-badge&logo=scikitlearn&logoColor=f59e0b)
-![NumPy](https://img.shields.io/badge/NumPy-0f172a?style=for-the-badge&logo=numpy&logoColor=38bdf8)
-![Pandas](https://img.shields.io/badge/Pandas-0f172a?style=for-the-badge&logo=pandas&logoColor=c084fc)
-![Whisper](https://img.shields.io/badge/OpenAI_Whisper-0f172a?style=for-the-badge&logoColor=ffffff)
-![Llama 3](https://img.shields.io/badge/Llama_3-0f172a?style=for-the-badge&logo=meta&logoColor=60a5fa)
-![Groq](https://img.shields.io/badge/Groq-0f172a?style=for-the-badge&logoColor=f97316)
-
-**Creative 3D, Web & Backend**
-
-![Three.js](https://img.shields.io/badge/Three.js-0f172a?style=for-the-badge&logo=threedotjs&logoColor=ffffff)
-![WebGL](https://img.shields.io/badge/WebGL-0f172a?style=for-the-badge&logo=webgl&logoColor=f59e0b)
-![JavaScript](https://img.shields.io/badge/JavaScript-0f172a?style=for-the-badge&logo=javascript&logoColor=fbbf24)
-![TypeScript](https://img.shields.io/badge/TypeScript-0f172a?style=for-the-badge&logo=typescript&logoColor=38bdf8)
-![HTML5](https://img.shields.io/badge/HTML5-0f172a?style=for-the-badge&logo=html5&logoColor=fb923c)
-![CSS3](https://img.shields.io/badge/CSS3-0f172a?style=for-the-badge&logo=css&logoColor=60a5fa)
-![Flask](https://img.shields.io/badge/Flask-0f172a?style=for-the-badge&logo=flask&logoColor=e2e8f0)
-![Gunicorn](https://img.shields.io/badge/Gunicorn-0f172a?style=for-the-badge&logo=gunicorn&logoColor=4ade80)
-
-**Extensions & Tooling**
-
-![VS Code Extensions](https://img.shields.io/badge/VS_Code_API-0f172a?style=for-the-badge&logoColor=38bdf8)
-![Chrome MV3](https://img.shields.io/badge/Chrome_MV3-0f172a?style=for-the-badge&logo=googlechrome&logoColor=5eead4)
-![Jupyter](https://img.shields.io/badge/Jupyter-0f172a?style=for-the-badge&logo=jupyter&logoColor=fb923c)
-![Git](https://img.shields.io/badge/Git-0f172a?style=for-the-badge&logo=git&logoColor=f87171)
-
+  <img src="./assets/tech-stack.svg" width="100%" alt="Tech Stack — AI, ML & Computer Vision, 3D, Web & Backend, Extensions & Tooling" />
 </div>
 
 ---
