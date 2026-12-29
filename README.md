@@ -47,10 +47,13 @@ Hey, I'm **Lobhas Ramatkar** — an **AI & Data Science** major who loves bridgi
   <a href="https://github.com/lobhasramatkar8888/BlackHole">
     <img src="./assets/card-blackhole.svg" width="49%" alt="Black Hole Explorer" />
   </a>
+  <a href="https://particlecolliderlab.onrender.com/">
+    <img src="./assets/card-particle-collider.svg" width="49%" alt="Particle Collider Lab — Live Demo" />
+  </a>
+  <br />
   <a href="https://github.com/lobhasramatkar8888/Botany">
     <img src="./assets/card-cells.svg" width="49%" alt="Botany — 3D Plant Cell Hub" />
   </a>
-  <br />
   <a href="https://github.com/lobhasramatkar8888/zoology">
     <img src="./assets/card-zoology.svg" width="49%" alt="Zoology — 3D Animal Cell Prototype" />
   </a>
